@@ -28,3 +28,11 @@ Ejemplo:
     "usuario": "jhon",
     "password": "123456"
 }
+
+## Pruebas realizadas
+
+- Registro de usuario correctamente.
+- Validación de campos obligatorios.
+- Validación de usuarios duplicados.
+- Inicio de sesión con credenciales correctas.
+- Rechazo de credenciales incorrectas.
