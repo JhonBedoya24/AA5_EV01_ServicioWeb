@@ -2,7 +2,9 @@
 
 ## Descripción
 
-Este proyecto corresponde a un servicio web desarrollado en Python utilizando Flask. Permite registrar usuarios y realizar el proceso de inicio de sesión mediante usuario y contraseña.
+Este proyecto corresponde a un servicio web desarrollado en Python utilizando Flask.
+
+El servicio permite registrar usuarios y realizar el proceso de inicio de sesión mediante usuario y contraseña.
 
 ## Tecnologías utilizadas
 
@@ -10,29 +12,13 @@ Este proyecto corresponde a un servicio web desarrollado en Python utilizando Fl
 - Flask
 - PyCharm
 - Git
+- GitHub
 
-## Servicios disponibles
+## Instalación
 
-### Registro
+1. Descargar o clonar el proyecto.
+2. Crear y activar el entorno virtual.
+3. Instalar las dependencias con:
 
-Método: `POST`
-
-Ruta:
-
-`/registro`
-
-Ejemplo:
-
-```json
-{
-    "usuario": "jhon",
-    "password": "123456"
-}
-
-## Pruebas realizadas
-
-- Registro de usuario correctamente.
-- Validación de campos obligatorios.
-- Validación de usuarios duplicados.
-- Inicio de sesión con credenciales correctas.
-- Rechazo de credenciales incorrectas.
+```bash
+pip install -r requirements.txt
